@@ -1,0 +1,43 @@
+
+.container{
+    display: grid;
+    grid-template-rows: auto ;
+    grid-template-columns: auto ;
+    grid-template-areas: 
+    "header header"
+    "sidebar main"
+    "footer footer"
+    ;
+    column-gap: 50px;
+}
+div {
+    justify-content: center;
+    background-color: lightgrey;
+    border: 2px solid black;
+    padding: 30px;
+
+}
+.header{
+    grid-template-areas: header;
+    justify-content: center;
+    text-align: center;
+}
+.mainContent{
+    grid-template-areas: main;
+}
+.footer{
+    grid-template-areas: footer;
+    padding: 30px;
+    text-align: center;
+    justify-content: center;
+    column-gap: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.navigationbar{
+    justify-content: left;
+    grid-template-areas: sidebar;
+
+}
+.skills{
+    color: red;
+}
